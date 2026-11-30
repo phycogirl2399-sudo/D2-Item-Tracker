@@ -202250,7 +202250,22 @@
    "vendors": [
     "Commander Zavala"
    ]
+  },
+  {
+   "ammo": 0,
+   "dmg": 0,
+   "group": "misc",
+   "hash": "802464007",
+   "icon": "",
+   "klass": 3,
+   "name": "Vanguard Tactician Armor",
+   "slot": "",
+   "tier": "Legendary",
+   "type": "Armor Set",
+   "vendors": [
+    "Commander Zavala"
+   ]
   }
  ],
- "updated": 1796015142
+ "updated": 1796021151
 }
